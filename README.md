@@ -323,9 +323,9 @@ $ tree /etc/libvirt/hooks/
 └── qemu.d
     └── win10
         ├── prepare
-        │   └── begin
+        │   └── begin
         └── release
-            └── end
+            └── end
 ```
 
 It's time to get our hands dirty... Create a file named `kvm.conf` and place it under `/etc/libvirt/hooks/`. Add the following entries to the file:
@@ -393,11 +393,11 @@ $ tree /etc/libvirt/hooks/
 └── qemu.d
     └── win10
         ├── prepare
-        │   └── begin
-        │       └── bind_vfio.sh
+        │   └── begin
+        │       └── bind_vfio.sh
         └── release
-            └── end
-                └── unbind_vfio.sh
+            └── end
+                └── unbind_vfio.sh
 ```
 
 We've succesfully created libvirt hook scripts to dynamically bind the vfio drivers before the VM starts and unbind these drivers after the VM terminates. At the moment, we're done messing around with libvirt hooks. We'll revisit this topic later on when we make performance tweaks to our VM ([see Part 4](#part4)).
@@ -577,9 +577,9 @@ $ tree /etc/libvirt/hooks/
 └── qemu.d
     └── win10
         ├── prepare
-        │   └── begin
+        │   └── begin
         │       ├── ...
-        │       └── alloc_hugepages.sh
+        │       └── alloc_hugepages.sh
         └── release
             └── end
                 ├── ...
@@ -653,9 +653,9 @@ $ tree /etc/libvirt/hooks/
 └── qemu.d
     └── win10
         ├── prepare
-        │   └── begin
-        │       ├── ...
-        │       └── cpu_mode_performance.sh
+        │   └── begin
+        │       ├── ...
+        │       └── cpu_mode_performance.sh
         └── release
             └── end
                 ├── ...
